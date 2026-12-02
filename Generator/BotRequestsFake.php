@@ -17,7 +17,7 @@ use Piwik\Plugins\VisitorGenerator\Generator;
 
 class BotRequestsFake extends Generator
 {
-    public function generate(int $time = null, int $idSite = 1, int $limit = 1000): int
+    public function generate(?int $time = null, int $idSite = 1, int $limit = 1000): int
     {
         $date = date("Y-m-d", $time);
 
