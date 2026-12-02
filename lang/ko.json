@@ -1,21 +1,25 @@
 {
     "VisitorGenerator": {
-        "AreYouSure": "정말로 가상 방문을 생성 하시겠습니까?",
+        "AreYouSure": "가상 방문을 생성하시겠습니까?",
+        "AutomaticReprocess": "다음에 Matomo 보고서를 열면 다시 처리됩니다. 몇 분이 걸릴 수 있습니다.",
         "ChoiceYes": "예",
-        "ConfirmVisitorGeneration": "박스 체크를 하여 방문자 생성을 승인해주세요.",
+        "CliToolUsage": "%1$sMatomo CLI 도구%2$s는 더 많은 방문뿐 아니라 사용자, 웹사이트 및 목표도 생성할 수 있습니다.",
+        "ConfirmVisitorGeneration": "확인란을 선택하여 방문자 생성을 확인하세요",
         "CustomMatomoUrl": "맞춤 Matomo URL",
         "DaysToCompute": "일별 계산",
         "GenerateFakeActions": "이 사이트에 매일 최소 %d개의 가상 활동이 생성될 것입니다.",
-        "LogImporterNote": "Matomo 내 대용량 테스트 데이터를 불러오는 더 빠른 도구가 있습니다. %1$sREADME%2$s를 봐주세요.",
+        "GeneratedVisitsFor": "%1$s의 최근 %2$s일 동안의 방문을 생성했습니다",
+        "LogImporterNote": "%1$sREADME%2$s에서 대용량 테스트 데이터를 Matomo로 더 빠르게 가져오는 도구에 대한 정보를 확인할 수 있습니다.",
         "NbRequestsPerSec": "초 단위의 요청수",
         "NotReversible": "Matomo 로그에서 이러한 방문을 %1$s 쉽게 제거할 수 없습니다 %2$s.",
         "NumberOfGeneratedActions": "생성된 활동 수",
-        "PleaseBePatient": "주의: 가상 방문과 활동을 생성함에 있어 시간이 걸립니다. 잠시만 기다려주세요…",
-        "PluginDescription": "Matomo 내 가상 방문과 활동을 생성합니다. 이는 Matomo 사용자나 개발자들이 Matomo 보고서를 만들기 위한 가상 데이터를 생성하는 쉬운 방법입니다.",
-        "ReRunArchiveScript": "보고서 새로 고침을 수행하기 위해 crontab의 './console core:archive' 명령어를 재실행해주세요. %1$s\"How to Set up Auto-Archiving of Your Reports\"를 봐주세요.%2$s",
+        "OverwriteLogFiles": "\"matomo.php\" 로그 파일을 덮어써 \"Apache combined log\" 형식의 가상 방문을 생성합니다(%s에서 파일을 변경하거나 추가하세요). 플러그인 개발자는 자신의 플러그인 'data' 폴더에 '*.log' 형식의 로그 파일을 추가할 수 있습니다.",
+        "PleaseBePatient": "방문과 활동을 생성하는 데 몇 분이 걸릴 수 있습니다.",
+        "PluginDescription": "Matomo에 가상 방문과 활동을 생성합니다. 가상 데이터를 생성하여 Matomo 보고서를 채울 수 있습니다.",
+        "ReRunArchiveScript": "%1$s\"보고서 자동 아카이빙 설정 방법\"%2$s에 따라 crontab의 './console core:archive' 명령을 다시 실행하여 보고서를 새로고침하세요",
         "SelectWebsite": "웹사이트 선택",
         "Submit": "제출",
         "VisitorGenerator": "방문자 생성기",
-        "Warning": "Matomo 데이터베이스에 기록되는 가짜 방문을 생성하려고합니다."
+        "Warning": "Matomo 데이터베이스에 가상 방문을 생성하려고 합니다."
     }
 }
