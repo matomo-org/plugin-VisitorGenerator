@@ -70,3 +70,5 @@
   * Added new command to send fake AI Bot Requests
 - 5.1.5 - 2025-11-24
   * Generate string order IDs occasionally
+- 5.1.6
+  * Fixed PHP 8.4 deprecation notices
