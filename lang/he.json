@@ -1,14 +1,25 @@
 {
     "VisitorGenerator": {
-        "AreYouSure": "בטוח שאתה רוצה לחולל ביקורים מזויפים?",
+        "AreYouSure": "ליצור ביקורים מדומים?",
+        "AutomaticReprocess": "בפעם הבאה שתצפו בדוחות Matomo, הם יעובדו מחדש. פעולה זו עשויה להימשך כמה דקות.",
         "ChoiceYes": "כן",
+        "CliToolUsage": "%1$sכלי שורת הפקודה של Matomo%2$s יכול ליצור לא רק ביקורים נוספים, אלא גם משתמשים, אתרים ויעדים.",
+        "ConfirmVisitorGeneration": "יש לסמן את התיבה כדי לאשר את יצירת המבקרים",
+        "CustomMatomoUrl": "כתובת URL מותאמת של Matomo",
         "DaysToCompute": "ימים לחישוב",
+        "GenerateFakeActions": "פעולה זו תיצור לפחות %d פעולות מדומות באתר זה בכל יום.",
+        "GeneratedVisitsFor": "נוצרו ביקורים עבור %1$s ועבור %2$s הימים האחרונים",
+        "LogImporterNote": "קובץ %1$sREADME%2$s מכיל מידע על כלי מהיר יותר לייבוא נתוני בדיקה רבים ל-Matomo.",
         "NbRequestsPerSec": "בקשות לשניה",
+        "NotReversible": "%1$sלא%2$s יהיה ניתן למחוק בקלות ביקורים אלה מיומני Matomo.",
         "NumberOfGeneratedActions": "מספורת פעולות שחוללו",
-        "PleaseBePatient": "לתשומת לבך: זה עלול לקחת מספר דקות לחולל ביקורים ופעולות, נא להתאזר בסבלנות…",
+        "OverwriteLogFiles": "דריסת קובצי היומן \"matomo.php\" כדי ליצור ביקורים מדומים בפורמט \"Apache combined log\" (שינוי או הוספת קבצים ב-%s). מפתחי תוספים מוסיפים קובצי יומן משלהם כקובצי '*.log' בתיקייה 'data' של התוסף שלהם.",
+        "PleaseBePatient": "יצירת ביקורים ופעולות עשויה להימשך כמה דקות.",
+        "PluginDescription": "יצירת ביקורים ופעולות מדומים ב-Matomo. יצירת נתונים מדומים למילוי דוחות Matomo.",
+        "ReRunArchiveScript": "יש להריץ שוב את פקודת ה-crontab‏ './console core:archive' כדי לרענן את הדוחות, לפי %1$s\"כיצד להגדיר העברה אוטומטית לארכיון של הדוחות שלכם\"%2$s",
         "SelectWebsite": "בחירת אתר",
         "Submit": "שליחה",
         "VisitorGenerator": "מחולל מבקרים",
-        "Warning": "אתה עומד לחולל ביקורים מזויפים שיאוכסנו במסד הנתונים של ה-Matomo שלך."
+        "Warning": "אתם עומדים ליצור ביקורים מדומים במסד הנתונים של Matomo שלכם."
     }
 }
