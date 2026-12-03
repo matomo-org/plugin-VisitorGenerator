@@ -1,13 +1,25 @@
 {
     "VisitorGenerator": {
-        "AreYouSure": "Bạn có chắc chắn bạn muốn tạo các lượt truy cập giả?",
+        "AreYouSure": "Tạo lượt truy cập giả lập?",
+        "AutomaticReprocess": "Lần tới khi bạn xem báo cáo Matomo, chúng sẽ được xử lý lại. Việc này có thể mất vài phút.",
         "ChoiceYes": "Có",
+        "CliToolUsage": "%1$sCông cụ dòng lệnh Matomo%2$s không chỉ có thể tạo thêm nhiều lượt truy cập mà còn cả người dùng, trang web và mục tiêu.",
+        "ConfirmVisitorGeneration": "Vui lòng đánh dấu ô để xác nhận tạo khách truy cập",
+        "CustomMatomoUrl": "URL Matomo tùy chỉnh",
         "DaysToCompute": "Các ngày cần tính",
+        "GenerateFakeActions": "Thao tác này sẽ tạo ít nhất %d hành động giả lập trên trang web này cho mỗi ngày.",
+        "GeneratedVisitsFor": "Đã tạo lượt truy cập cho %1$s và cho %2$s ngày gần nhất",
+        "LogImporterNote": "%1$sREADME%2$s có thông tin về một công cụ nhanh hơn để nhập lượng lớn dữ liệu thử nghiệm vào Matomo.",
         "NbRequestsPerSec": "Các yêu cầu mỗi giây",
         "NotReversible": "Nó sẽ %1$s %2$s không có thể dễ dàng xóa các truy cập từ các bản ghi Matomo.",
-        "SelectWebsite": "Chọn website",
+        "NumberOfGeneratedActions": "Số hành động đã tạo",
+        "OverwriteLogFiles": "Ghi đè các tệp nhật ký \"matomo.php\" để tạo lượt truy cập giả lập theo định dạng \"Apache combined log\" (thay đổi hoặc thêm tệp trong %s). Nhà phát triển tiện ích thêm tệp nhật ký riêng dưới dạng tệp '*.log' trong thư mục 'data' của tiện ích.",
+        "PleaseBePatient": "Việc tạo lượt truy cập và hành động có thể mất vài phút.",
+        "PluginDescription": "Tạo lượt truy cập và hành động giả lập trong Matomo. Tạo dữ liệu giả lập để điền vào các báo cáo Matomo.",
+        "ReRunArchiveScript": "Vui lòng chạy lại lệnh crontab './console core:archive' để làm mới báo cáo, theo %1$s\"Cách thiết lập tổng hợp báo cáo tự động\"%2$s",
+        "SelectWebsite": "Chọn trang web",
         "Submit": "Trình (submit)",
         "VisitorGenerator": "Người tạo khách truy cập",
-        "Warning": "Bạn muốn tạo ra truy cập giả mạo sẽ được ghi lại trong cơ sở dữ liệu Matomo của bạn."
+        "Warning": "Bạn sắp tạo các lượt truy cập giả lập trong cơ sở dữ liệu Matomo."
     }
 }
