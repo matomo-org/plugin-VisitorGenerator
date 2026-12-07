@@ -82,5 +82,5 @@
 - 6.0.3 - 2026-11-30
   * Applied the `--timeout` option of `visitorgenerator:generate-visits` to fake visits too, and rejected invalid values
 
-- 6.0.4
+- 6.0.4 - 2026-12-07
   * Fixed PHP 8.4 deprecation notices
