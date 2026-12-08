@@ -1,12 +1,25 @@
 {
     "VisitorGenerator": {
+        "AreYouSure": "Kas genereerida kunstlikke külastusi?",
+        "AutomaticReprocess": "Matomo aruanded töödeldakse uuesti, kui neid järgmisel korral vaatad. See võib võtta mõne minuti.",
         "ChoiceYes": "Jah",
+        "CliToolUsage": "%1$sMatomo käsureatööriist%2$s saab genereerida veel rohkem külastusi ning lisaks ka kasutajaid, veebilehti ja eesmärke.",
+        "ConfirmVisitorGeneration": "Külastuste genereerimise kinnitamiseks märgi ruut",
+        "CustomMatomoUrl": "Kohandatud Matomo URL",
         "DaysToCompute": "Loodavate päevade arv",
+        "GenerateFakeActions": "See genereerib sellel veebilehel iga päeva kohta vähemalt %d kunstlikku tegevust.",
+        "GeneratedVisitsFor": "Genereeritud külastused: %1$s ja viimased %2$s päeva",
+        "LogImporterNote": "%1$sREADME%2$s sisaldab teavet kiirema tööriista kohta, millega saab importida Matomosse suuri katseandmestikke.",
         "NbRequestsPerSec": "Päringut sekundis",
+        "NotReversible": "Neid külastusi %1$sei ole%2$s võimalik Matomo logidest lihtsalt kustutada.",
         "NumberOfGeneratedActions": "Genereeritud tegevuste arv",
+        "OverwriteLogFiles": "Kirjuta „matomo.php“ logifailid üle, et genereerida kunstlikke külastusi vormingus „Apache combined log“ (muuda või lisa faile asukohas %s). Lisatarkvara arendajad lisavad oma logifailid kujul '*.log' oma lisatarkvara kausta 'data'.",
+        "PleaseBePatient": "Külastuste ja tegevuste genereerimine võib võtta mõne minuti.",
+        "PluginDescription": "Loo Matomos kunstlikke külastusi ja tegevusi. Genereeri katseandmeid Matomo aruannete täitmiseks.",
+        "ReRunArchiveScript": "Aruannete värskendamiseks käivita uuesti crontab'i käsk './console core:archive', järgides juhendit %1$s„Kuidas seadistada aruannete automaatset arhiveerimist“%2$s.",
         "SelectWebsite": "Vali veebileht",
         "Submit": "Jätka",
         "VisitorGenerator": "Külastuste generaator",
-        "Warning": "Sa oled genereerimas võltse külastusi, mis salvestatakse sinu Matomou andmebaasis."
+        "Warning": "Oled genereerimas kunstlikke külastusi oma Matomo andmebaasi."
     }
 }
