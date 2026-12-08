@@ -1,6 +1,6 @@
 {
     "VisitorGenerator": {
-        "AreYouSure": "Biztosan szeretnél fals adatokat generálni?",
+        "AreYouSure": "Létrehozza a mesterséges látogatásokat?",
         "AutomaticReprocess": "A Matomo-jelentések következő megnyitásakor újrafeldolgozás történik. Ez néhány percet vehet igénybe.",
         "ChoiceYes": "Igen",
         "CliToolUsage": "A %1$sMatomo parancssori eszköze%2$s nemcsak még több látogatást, hanem felhasználókat, webhelyeket és célokat is létrehozhat.",
@@ -17,9 +17,9 @@
         "PleaseBePatient": "A látogatások és műveletek létrehozása néhány percet vehet igénybe.",
         "PluginDescription": "Mesterséges látogatásokat és műveleteket hoz létre a Matomóban. Tesztadatokat állít elő a Matomo-jelentések feltöltéséhez.",
         "ReRunArchiveScript": "A jelentések frissítéséhez futtassa újra a crontab „./console core:archive” parancsát a %1$s„A jelentések automatikus archiválásának beállítása”%2$s útmutató szerint.",
-        "SelectWebsite": "Weboldal kiválasztása",
+        "SelectWebsite": "Webhely kiválasztása",
         "Submit": "Elküld",
         "VisitorGenerator": "Látogatógenerátor",
-        "Warning": "Fals látogatások generálására készülsz, melyeket rögzíteni fogunk a Matomo adatbázisban."
+        "Warning": "Mesterséges látogatásokat készül létrehozni a Matomo adatbázisában."
     }
 }
