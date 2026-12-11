@@ -1,8 +1,25 @@
 {
     "VisitorGenerator": {
+        "AreYouSure": "Generuoti netikrus apsilankymus?",
+        "AutomaticReprocess": "Kai kitą kartą atversite Matomo ataskaitas, jos bus apdorotos iš naujo. Tai gali užtrukti kelias minutes.",
         "ChoiceYes": "Taip",
+        "CliToolUsage": "%1$sMatomo komandų eilutės įrankis%2$s gali sugeneruoti ne tik dar daugiau apsilankymų, bet ir naudotojus, svetaines bei uždavinius.",
+        "ConfirmVisitorGeneration": "Pažymėkite langelį, kad patvirtintumėte lankytojų generavimą",
+        "CustomMatomoUrl": "Pasirinktinis Matomo URL",
+        "DaysToCompute": "Generuojamų dienų skaičius",
+        "GenerateFakeActions": "Kiekvienai dienai šioje svetainėje bus sugeneruoti netikri veiksmai. Mažiausias jų skaičius: %d.",
+        "GeneratedVisitsFor": "Sugeneruoti apsilankymai svetainei „%1$s“ per pastarąsias dienas (dienų skaičius: %2$s)",
+        "LogImporterNote": "%1$sREADME%2$s faile rasite informacijos apie spartesnį įrankį dideliems bandomųjų duomenų kiekiams importuoti į Matomo.",
         "NbRequestsPerSec": "Užklausų per sekundę",
+        "NotReversible": "Šių apsilankymų %1$snebus%2$s galima lengvai ištrinti iš Matomo žurnalų.",
+        "NumberOfGeneratedActions": "Sugeneruotų veiksmų skaičius",
+        "OverwriteLogFiles": "Perrašykite „matomo.php“ žurnalo failus, kad sugeneruotumėte netikrus apsilankymus „Apache combined log“ formatu (pakeiskite arba pridėkite failų aplanke %s). Įskiepių kūrėjai savo žurnalo failus prideda kaip '*.log' failus į savo įskiepio aplanką 'data'.",
+        "PleaseBePatient": "Apsilankymų ir veiksmų generavimas gali užtrukti kelias minutes.",
+        "PluginDescription": "Kurkite netikrus apsilankymus ir veiksmus Matomo. Generuokite netikrus duomenis Matomo ataskaitoms užpildyti.",
+        "ReRunArchiveScript": "Norėdami atnaujinti ataskaitas, dar kartą paleiskite crontab komandą './console core:archive', kaip aprašyta %1$sataskaitų automatinio archyvavimo nustatymo vadove%2$s",
+        "SelectWebsite": "Pasirinkite svetainę",
         "Submit": "Pateikti",
-        "VisitorGenerator": "Apsilankymų generatorius"
+        "VisitorGenerator": "Apsilankymų generatorius",
+        "Warning": "Ketinate sugeneruoti netikrus apsilankymus savo Matomo duomenų bazėje."
     }
 }
