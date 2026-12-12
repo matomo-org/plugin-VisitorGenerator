@@ -1,1 +1,25 @@
-{}
+{
+    "VisitorGenerator": {
+        "AreYouSure": "Tiġġenera żjarat foloz?",
+        "AutomaticReprocess": "Id-darba li jmiss li żżur ir-rapporti ta' Matomo, dawn jerġgħu jiġu pproċessati. Dan jista' jieħu ftit minuti.",
+        "ChoiceYes": "Iva",
+        "CliToolUsage": "Il-%1$sgħodda CLI ta' Matomo%2$s tista' tiġġenera mhux biss saħansitra aktar żjarat, iżda anke utenti, siti web u għanijiet.",
+        "ConfirmVisitorGeneration": "Jekk jogħġbok immarka l-kaxxa biex tikkonferma l-ġenerazzjoni tal-viżitaturi",
+        "CustomMatomoUrl": "URL personalizzat ta' Matomo",
+        "DaysToCompute": "Jiem li għandhom jiġu kkalkulati",
+        "GenerateFakeActions": "Dan se jiġġenera mill-inqas %d azzjonijiet foloz f'dan is-sit għal kull jum.",
+        "GeneratedVisitsFor": "Ġew iġġenerati żjarat għal %1$s u għall-aħħar %2$s jiem",
+        "LogImporterNote": "Ir-%1$sREADME%2$s fih informazzjoni dwar għodda aktar mgħaġġla li timporta volum kbir ta' data tat-test f'Matomo.",
+        "NbRequestsPerSec": "Talbiet kull sekonda",
+        "NotReversible": "%1$s Ma%2$s jkunx possibbli li dawn iż-żjarat jitħassru faċilment mir-reġistri ta' Matomo.",
+        "NumberOfGeneratedActions": "Numru ta' azzjonijiet iġġenerati",
+        "OverwriteLogFiles": "Issostitwixxi l-fajls tar-reġistru \"matomo.php\" biex tiġġenera żjarat foloz fil-format \"Apache combined log\" (ibdel jew żid fajls f'%s). L-iżviluppaturi tal-plugins iżidu l-fajls tar-reġistru tagħhom bħala fajls '*.log' f'folder 'data' tal-plugin tagħhom.",
+        "PleaseBePatient": "Il-ġenerazzjoni taż-żjarat u tal-azzjonijiet tista' tieħu ftit minuti.",
+        "PluginDescription": "Oħloq żjarat u azzjonijiet foloz f'Matomo. Iġġenera data falza biex timla r-rapporti ta' Matomo.",
+        "ReRunArchiveScript": "Jekk jogħġbok erġa' ħaddem il-kmand crontab './console core:archive' biex taġġorna r-rapporti, skont %1$s\"Kif tissettja l-arkivjar awtomatiku tar-rapporti tiegħek\"%2$s",
+        "SelectWebsite": "Agħżel sit web",
+        "Submit": "Ibgħat",
+        "VisitorGenerator": "Ġeneratur tal-Viżitaturi",
+        "Warning": "Int se tiġġenera żjarat foloz fid-database ta' Matomo tiegħek."
+    }
+}
