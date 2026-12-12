@@ -1,7 +1,25 @@
 {
     "VisitorGenerator": {
+        "AreYouSure": "Vai ģenerēt testa apmeklējumus?",
+        "AutomaticReprocess": "Nākamreiz atverot Matomo pārskatus, tie tiks apstrādāti no jauna. Tas var aizņemt dažas minūtes.",
         "ChoiceYes": "Jā",
-        "SelectWebsite": "Izvēlēties vietni",
-        "Submit": "Apstiprināt"
+        "CliToolUsage": "%1$sMatomo komandrindas rīks%2$s var ģenerēt ne tikai vēl vairāk apmeklējumu, bet arī lietotājus, vietnes un mērķus.",
+        "ConfirmVisitorGeneration": "Lūdzu, atzīmējiet izvēles rūtiņu, lai apstiprinātu apmeklētāju ģenerēšanu",
+        "CustomMatomoUrl": "Pielāgots Matomo URL",
+        "DaysToCompute": "Aprēķināmo dienu skaits",
+        "GenerateFakeActions": "Šajā vietnē katrai dienai tiks ģenerētas vismaz %d testa darbības.",
+        "GeneratedVisitsFor": "Ģenerēti apmeklējumi vietnei %1$s un par pēdējām %2$s dienām",
+        "LogImporterNote": "Failā %1$sREADME%2$s ir informācija par ātrāku rīku lielu testa datu apjomu importēšanai Matomo.",
+        "NbRequestsPerSec": "Pieprasījumi sekundē",
+        "NotReversible": "Šos apmeklējumus %1$snevarēs%2$s viegli izdzēst no Matomo žurnāliem.",
+        "NumberOfGeneratedActions": "Ģenerēto darbību skaits",
+        "OverwriteLogFiles": "Pārrakstiet “matomo.php” žurnālfailus, lai ģenerētu testa apmeklējumus formātā “Apache combined log” (mainiet vai pievienojiet failus mapē %s). Spraudņu izstrādātāji pievieno savus žurnālfailus kā “*.log” failus sava spraudņa mapē “data”.",
+        "PleaseBePatient": "Apmeklējumu un darbību ģenerēšana var aizņemt dažas minūtes.",
+        "PluginDescription": "Izveido testa apmeklējumus un darbības Matomo. Ģenerē testa datus Matomo pārskatu aizpildīšanai.",
+        "ReRunArchiveScript": "Lūdzu, vēlreiz izpildiet crontab komandu './console core:archive', lai atjauninātu pārskatus atbilstoši norādījumiem %1$s“Pārskatu automātiskās arhivēšanas iestatīšana”%2$s",
+        "SelectWebsite": "Atlasīt vietni",
+        "Submit": "Apstiprināt",
+        "VisitorGenerator": "Apmeklētāju ģenerators",
+        "Warning": "Jūs ģenerēsiet testa apmeklējumus savā Matomo datubāzē."
     }
 }
