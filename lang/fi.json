@@ -1,22 +1,25 @@
 {
     "VisitorGenerator": {
-        "AreYouSure": "Haluatko varmasti luoda valheellisia käyntejä?",
-        "AutomaticReprocess": "Raportit käsitellään uudelleen, kun käyt seuraavan kerran Matomon raporteissa. Tämä saattaa kestää joitakin minuutteja.",
+        "AreYouSure": "Luodaanko valekäyntejä?",
+        "AutomaticReprocess": "Kun avaat seuraavan kerran Matomon raportit, ne käsitellään uudelleen. Tämä voi kestää muutaman minuutin.",
         "ChoiceYes": "Kyllä",
-        "ConfirmVisitorGeneration": "Varmista kävijöiden luominen rastittamalla valintalaatikko",
+        "CliToolUsage": "Matomon %1$skomentorivityökalu (CLI)%2$s voi luoda vielä enemmän käyntejä sekä myös käyttäjiä, verkkosivustoja ja tavoitteita.",
+        "ConfirmVisitorGeneration": "Vahvista kävijöiden luonti rastittamalla valintaruutu",
         "CustomMatomoUrl": "Muokattu Matomon osoite",
         "DaysToCompute": "Päivien määrä",
         "GenerateFakeActions": "Tämä luo vähintään %d väärennettyä toimintoa tälle sivustolle joka päivä.",
         "GeneratedVisitsFor": "Tehdyt käynnit %1$s:lla viimeisten %2$s päivän aikana",
-        "LogImporterNote": "On olemassa myös nopeampi työkalu, joka tuo suuria testidatoja Matomoon, katso %1$sREADME%2$s.",
+        "LogImporterNote": "Tiedostossa %1$sREADME%2$s on tietoa nopeammasta työkalusta, joka tuo suuria testiaineistoja Matomoon.",
         "NbRequestsPerSec": "Pyyntöä / sekunti",
         "NotReversible": "Näitä käyntejä %1$sei voi%2$s helposti poistaa Matomon lokeista.",
         "NumberOfGeneratedActions": "Toimeenpantujen toimintojen lukumäärä",
+        "OverwriteLogFiles": "Korvaa \"matomo.php\"-lokitiedostot valekäyntien luomiseksi \"Apache combined log\" -muodossa (muuta tai lisää tiedostoja kansiossa %s). Lisäosien kehittäjät lisäävät omat lokitiedostonsa '*.log'-tiedostoina lisäosansa 'data'-kansioon.",
         "PleaseBePatient": "Vierailujen ja toimien luominen voi kestää muutaman minuutin.",
+        "PluginDescription": "Luo valekäyntejä ja -toimintoja Matomoon. Luo valetietoja Matomo-raporttien täyttämiseksi.",
         "ReRunArchiveScript": "Suorita crontab-komento './console core:archive' uudelleen virkistääksesi raportit kohdan %1$s\"Raporttien automaattisen arkistoinnin määrittäminen\"%2$s mukaisesti",
-        "SelectWebsite": "Valitse sivusto",
+        "SelectWebsite": "Valitse verkkosivusto",
         "Submit": "Lähetä",
         "VisitorGenerator": "Kävijöiden luonti",
-        "Warning": "Olet luomassa valheellisia käyntejä, jotka tallennetaan Matomon tietokantaan."
+        "Warning": "Olet luomassa valekäyntejä Matomo-tietokantaasi."
     }
 }
