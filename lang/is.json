@@ -1,5 +1,25 @@
 {
     "VisitorGenerator": {
-        "ChoiceYes": "Já"
+        "AreYouSure": "Mynda gerviheimsóknir?",
+        "AutomaticReprocess": "Næst þegar þú skoðar skýrslur Matomo verða þær unnar aftur. Þetta gæti tekið nokkrar mínútur.",
+        "ChoiceYes": "Já",
+        "CliToolUsage": "%1$sMatomo CLI verkfærið%2$s getur ekki aðeins myndað enn fleiri heimsóknir, heldur einnig notendur, vefi og markmið.",
+        "ConfirmVisitorGeneration": "Hakaðu í reitinn til að staðfesta myndun heimsókna",
+        "CustomMatomoUrl": "Sérsniðin vefslóð Matomo",
+        "DaysToCompute": "Dagar sem á að reikna",
+        "GenerateFakeActions": "Þetta myndar að minnsta kosti %d gerviaðgerðir á þessum vef fyrir hvern dag.",
+        "GeneratedVisitsFor": "Heimsóknir myndaðar fyrir %1$s og síðustu %2$s daga",
+        "LogImporterNote": "Í %1$sREADME%2$s eru upplýsingar um hraðvirkara verkfæri sem flytur mikið magn prófunargagna inn í Matomo.",
+        "NbRequestsPerSec": "Beiðnir á sekúndu",
+        "NotReversible": "Það verður %1$s ekki%2$s hægt að eyða þessum heimsóknum auðveldlega úr annálum Matomo.",
+        "NumberOfGeneratedActions": "Fjöldi myndaðra aðgerða",
+        "OverwriteLogFiles": "Skrifa yfir \"matomo.php\" annálaskrárnar til að mynda gerviheimsóknir á \"Apache combined log\" sniði (breyttu eða bættu við skrám í %s). Íbótahönnuðir bæta eigin annálaskrám við sem '*.log' skrám í 'data' möppu íbótarinnar sinnar.",
+        "PleaseBePatient": "Það getur tekið nokkrar mínútur að mynda heimsóknir og aðgerðir.",
+        "PluginDescription": "Búðu til gerviheimsóknir og -aðgerðir í Matomo. Myndaðu gervigögn til að fylla skýrslur Matomo.",
+        "ReRunArchiveScript": "Keyrðu crontab skipunina './console core:archive' aftur til að uppfæra skýrslurnar, samkvæmt %1$s\"How to set up auto-archiving of your reports\"%2$s",
+        "SelectWebsite": "Veldu vef",
+        "Submit": "Senda",
+        "VisitorGenerator": "Heimsóknamyndari",
+        "Warning": "Þú ert við það að mynda gerviheimsóknir í Matomo gagnagrunninn þinn."
     }
 }
