@@ -1,11 +1,25 @@
 {
     "VisitorGenerator": {
-        "AreYouSure": "Ste prepričani, da želite generirate navidezne obiske?",
+        "AreYouSure": "Želite ustvariti navidezne obiske?",
+        "AutomaticReprocess": "Ob naslednjem ogledu poročil Matomo bodo ta znova obdelana. To lahko traja nekaj minut.",
         "ChoiceYes": "Da",
+        "CliToolUsage": "%1$sOrodje ukazne vrstice Matomo%2$s lahko poleg še več obiskov ustvari tudi uporabnike, spletna mesta in cilje.",
+        "ConfirmVisitorGeneration": "Za potrditev ustvarjanja obiskovalcev označite potrditveno polje",
+        "CustomMatomoUrl": "URL sistema Matomo po meri",
+        "DaysToCompute": "Število dni za izračun",
+        "GenerateFakeActions": "Za vsak dan se bodo na tem spletnem mestu ustvarila navidezna dejanja. Najmanjše število na dan: %d.",
+        "GeneratedVisitsFor": "Ustvarjeni obiski za %1$s in za zadnje obdobje (število dni: %2$s)",
+        "LogImporterNote": "%1$sREADME%2$s vsebuje informacije o hitrejšem orodju za uvoz velikih količin testnih podatkov v Matomo.",
         "NbRequestsPerSec": "Zahtev na sekundo",
-        "SelectWebsite": "Izberi spletno stran",
+        "NotReversible": "Teh obiskov %1$sne%2$s bo mogoče preprosto izbrisati iz dnevnikov Matomo.",
+        "NumberOfGeneratedActions": "Število ustvarjenih dejanj",
+        "OverwriteLogFiles": "Prepišite dnevniške datoteke \"matomo.php\" za ustvarjanje navideznih obiskov v obliki \"Apache combined log\" (spremenite ali dodajte datoteke v %s). Razvijalci vtičnikov dodajo svoje dnevnike kot datoteke '*.log' v mapo 'data' svojega vtičnika.",
+        "PleaseBePatient": "Ustvarjanje obiskov in dejanj lahko traja nekaj minut.",
+        "PluginDescription": "Ustvarjajte navidezne obiske in dejanja v sistemu Matomo. Ustvarite navidezne podatke za izpolnjevanje poročil Matomo.",
+        "ReRunArchiveScript": "Za osvežitev poročil znova izvedite ukaz crontab './console core:archive' v skladu z navodili %1$s\"Kako nastaviti samodejno arhiviranje poročil\"%2$s",
+        "SelectWebsite": "Izberi spletno mesto",
         "Submit": "Uveljavi",
         "VisitorGenerator": "Generator Obiskovalcev",
-        "Warning": "Ravnokar boste generirali navidezne obiske, ki bodo shranjeni v podatkovno bazo vašega sistema Matomo."
+        "Warning": "Ustvarili boste navidezne obiske v podatkovni zbirki Matomo."
     }
 }

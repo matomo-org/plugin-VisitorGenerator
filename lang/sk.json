@@ -1,14 +1,25 @@
 {
     "VisitorGenerator": {
-        "AreYouSure": "Ste si istí, že chcete vytvoriť falošné návštevy?",
+        "AreYouSure": "Vygenerovať fiktívne návštevy?",
+        "AutomaticReprocess": "Pri ďalšom otvorení reportov Matomo sa reporty znova spracujú. Môže to trvať niekoľko minút.",
         "ChoiceYes": "Áno",
+        "CliToolUsage": "%1$sNástroj Matomo CLI%2$s umožňuje generovať nielen ešte viac návštev, ale aj používateľov, weby a ciele.",
+        "ConfirmVisitorGeneration": "Začiarknutím políčka potvrďte generovanie návštev",
+        "CustomMatomoUrl": "Vlastná URL adresa Matomo",
         "DaysToCompute": "Dni pre výpočet",
+        "GenerateFakeActions": "Na tomto webe sa za každý deň vygeneruje minimálny počet fiktívnych akcií %d.",
         "GeneratedVisitsFor": "Generované návštevy pre %1$s a pre posledných %2$s dní",
+        "LogImporterNote": "V súbore %1$sREADME%2$s nájdete informácie o rýchlejšom nástroji na import veľkého množstva testovacích údajov do Matomo.",
         "NbRequestsPerSec": "Žiadosti za sekundu",
         "NotReversible": "To bude %1$s %2$s možné ľahko odstrániť pre tieto návštevy v záznamoch.",
+        "NumberOfGeneratedActions": "Počet vygenerovaných akcií",
+        "OverwriteLogFiles": "Prepíšte súbory denníka \"matomo.php\", aby sa vygenerovali fiktívne návštevy vo formáte \"Apache combined log\" (zmeňte alebo pridajte súbory v %s). Vývojári pluginov pridávajú vlastné súbory denníka ako súbory '*.log' do priečinka 'data' svojho pluginu.",
+        "PleaseBePatient": "Generovanie návštev a akcií môže trvať niekoľko minút.",
+        "PluginDescription": "Vytvárajte v Matomo fiktívne návštevy a akcie. Generujte fiktívne údaje na naplnenie reportov Matomo.",
+        "ReRunArchiveScript": "Ak chcete obnoviť reporty, znova spustite príkaz crontab './console core:archive' podľa návodu %1$s„Ako nastaviť automatickú archiváciu reportov“%2$s.",
         "SelectWebsite": "Vybrať web",
         "Submit": "Odoslať",
         "VisitorGenerator": "Generátor návštev",
-        "Warning": "Chystáte sa vytvárať falošné návštev, ktoré budú zaznamenané v databáze."
+        "Warning": "Chystáte sa vygenerovať fiktívne návštevy do databázy Matomo."
     }
 }
