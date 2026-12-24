@@ -20,7 +20,7 @@ class GenerateGoals extends ConsoleCommand
     protected function configure()
     {
         $this->setName('visitorgenerator:generate-goals');
-        $this->setDescription('Generates a few predefined goals for a specific site. If one of the predefined goals already exist they will not be created again. This command is intended for developers.');
+        $this->setDescription('Generates a few predefined goals for a specific site. If any of the predefined goals already exist, they will not be created again. This command is intended for developers.');
         $this->addRequiredValueOption('idsite', null, 'Defines the site the goals should be generated for');
     }
 
@@ -34,7 +34,7 @@ class GenerateGoals extends ConsoleCommand
 
         $goalIds = Access::doAsSuperUser(function () use ($idSite) {
             if (!Site::getSite($idSite)) {
-                throw new \InvalidArgumentException('idsite is not a valid, no such site found');
+                throw new \InvalidArgumentException('idsite is not valid, no such site found');
             }
 
             $goalsGenerator = new Goals();

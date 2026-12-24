@@ -95,7 +95,7 @@ Keeps 500 log lines per day as well as all lines containing the term "ec_id"
             return PIWIK_INCLUDE_PATH . '/' . $file;
         }
 
-        throw new \InvalidArgumentException('Cannot find file, please specify an absoulute path and make sure the file is readable.');
+        throw new \InvalidArgumentException('Cannot find file, please specify an absolute path and make sure the file is readable.');
     }
 
     private function getDateFromTime($parsed)

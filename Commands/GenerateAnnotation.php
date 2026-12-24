@@ -21,7 +21,7 @@ class GenerateAnnotation extends ConsoleCommand
     {
         $this->setName('visitorgenerator:generate-annotation');
         $this->setDescription('Generates an annotation for the current day. This command is intended for developers.');
-        $this->addRequiredValueOption('idsite', null, 'Defines the site the goals should be generated for');
+        $this->addRequiredValueOption('idsite', null, 'Defines the site the annotation should be generated for');
     }
 
     /**
@@ -34,7 +34,7 @@ class GenerateAnnotation extends ConsoleCommand
 
         Access::doAsSuperUser(function () use ($idSite) {
             if (!Site::getSite($idSite)) {
-                throw new \InvalidArgumentException('idsite is not a valid, no such site found');
+                throw new \InvalidArgumentException('idsite is not valid, no such site found');
             }
 
             $annotations = new Annotations();

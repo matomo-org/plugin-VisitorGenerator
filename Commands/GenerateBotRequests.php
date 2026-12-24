@@ -123,7 +123,7 @@ class GenerateBotRequests extends ConsoleCommand
 
         return Access::doAsSuperUser(function () use ($idSite) {
             if (!Site::getSite($idSite)) {
-                throw new \InvalidArgumentException('idsite is not a valid, no such site found');
+                throw new \InvalidArgumentException('idsite is not valid, no such site found');
             }
 
             return $idSite;

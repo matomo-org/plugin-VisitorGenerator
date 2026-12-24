@@ -23,7 +23,7 @@ class BotRequestsFake extends Generator
 
         $tracker = $this->makeMatomoTracker($idSite);
         $tracker->enableBulkTracking();
-        $tokenAuth = Piwik::requestTemporarySystemAuthToken('VistorGenerator', 24);
+        $tokenAuth = Piwik::requestTemporarySystemAuthToken('VisitorGenerator', 24);
         $site = $this->getCurrentSite($idSite);
 
         $i = 0;
