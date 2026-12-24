@@ -107,7 +107,7 @@ This will anonymize the log file and place the log in the plugins/CustomVariable
             return PIWIK_INCLUDE_PATH . '/' . $file;
         }
 
-        throw new \InvalidArgumentException('Cannot find file, please specify an absoulute path and make sure the file is readable.');
+        throw new \InvalidArgumentException('Cannot find file, please specify an absolute path and make sure the file is readable.');
     }
 
     private function replaceWords($subject, $wordsToBeReplaced)

@@ -355,6 +355,6 @@ class VisitsFake extends Generator
 
     protected function getTokenAuth(): ?string
     {
-        return Piwik::requestTemporarySystemAuthToken('VistorGenerator', 24);
+        return Piwik::requestTemporarySystemAuthToken('VisitorGenerator', 24);
     }
 }

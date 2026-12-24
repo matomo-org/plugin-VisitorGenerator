@@ -15,7 +15,7 @@ class LogParser
     private $file = array();
 
     /**
-     * An absoulte path to a log file that should be parsed.
+     * An absolute path to a log file that should be parsed.
      *
      * @param string $file
      */
